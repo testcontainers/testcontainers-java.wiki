@@ -23,5 +23,6 @@ This list may cross over with the [issues list](https://github.com/testcontainer
 * **Support integration testing in other languages/environments**. .NET and NodeJS seem like sensible options here.
 * **Allow a JUnit @Rule to point to a local `Dockerfile` rather than an imagename**. Perhaps.
 * **Allow a JUnit @Rule to point to a local `docker-compose.yml` file**. The effect would be that a single @Rule could bring up a complete set of containers from the same manifest used elsewhere. This might be useful and reduce duplication, but would perhaps be fairly difficult.
+* For recorded selenium videos, **record selenium/JUnit events in textual form**. Simple video subtitles in a .srt file alongside the video ought to get a lot done here for very little effort.
 * **Don't enter the build tools space**
 * **Don't become involved in live run-time environments**. This is a tool for testing. Some features could technically be misused in a live environment, but this isn't something we should want to support.
